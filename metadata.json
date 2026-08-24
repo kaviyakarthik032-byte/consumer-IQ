@@ -1,0 +1,7 @@
+{
+  "name": "ConsumerIQ",
+  "description": "AI-Powered Demand Validation Engine for startup founders and entrepreneurs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
